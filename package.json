@@ -1,0 +1,23 @@
+{
+  "name": "crush-check-privacy",
+  "version": "1.0.0",
+  "description": "",
+  "main": "main.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/GIGOpenSource/crush-check-privacy.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/GIGOpenSource/crush-check-privacy/issues"
+  },
+  "homepage": "https://github.com/GIGOpenSource/crush-check-privacy#readme",
+  "dependencies": {
+    "vue-i18n": "^11.2.8"
+  }
+}
