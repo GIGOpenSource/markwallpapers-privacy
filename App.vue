@@ -21,6 +21,7 @@ export default {
 				savedLanguage = 'ko'
 			} else {
 				savedLanguage = 'en'
+				console.log(1111)
 			}
 		}
 		  uni.setStorageSync('locale', savedLanguage)
